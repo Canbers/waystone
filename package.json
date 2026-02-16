@@ -1,0 +1,10 @@
+{
+  "name": "waystone",
+  "version": "0.1.0",
+  "description": "Constrained spatial layout engine — semantic spec in, navigable 2D tilemap out.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "generate": "node generate.js"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "seed": 100,
+  "size": { "width": 20, "height": 20 },
+  "zones": [
+    { "id": "center", "position": "center", "density": "low", "type": "residential" }
+  ],
+  "terrain": {
+    "edges": { "north": { "type": "grass" }, "east": { "type": "grass" }, "west": { "type": "grass" } }
+  },
+  "neighbourConstraints": {
+    "south": {
+      "segments": [
+        { "start": 0, "end": 19, "terrain": "grass", "elevation": 0 }
+      ]
+    }
+  }
+}

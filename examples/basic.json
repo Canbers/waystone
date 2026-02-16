@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "size": { "width": 40, "height": 24 },
+  "zones": [
+    { "id": "noble", "position": "north" },
+    { "id": "market", "position": "center" },
+    { "id": "docks", "position": "west" },
+    { "id": "slums", "position": "south" },
+    { "id": "eastgate", "position": "east" }
+  ]
+}

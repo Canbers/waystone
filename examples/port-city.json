@@ -1,0 +1,25 @@
+{
+  "seed": 40,
+  "size": { "width": 100, "height": 60 },
+  "terrain": {
+    "edges": { "west": { "type": "ocean" }, "north": { "type": "cliffs", "elevation": "high" } },
+    "features": [{ "type": "elevation", "bias": "north-high" }]
+  },
+  "zones": [
+    { "id": "noble", "position": "north", "density": "low", "type": "residential-wealthy" },
+    { "id": "market", "position": "center", "density": "high", "type": "commercial" },
+    { "id": "docks", "position": "west", "density": "high", "type": "commercial" },
+    { "id": "slums", "position": "south", "density": "high", "type": "residential" },
+    { "id": "eastgate", "position": "east", "density": "medium", "type": "commercial" }
+  ],
+  "landmarks": [
+    { "name": "Castle Ashworth", "zone": "noble", "size": "large", "type": "fortification" },
+    { "name": "The Rusty Anchor", "zone": "docks", "size": "small", "type": "tavern" }
+  ],
+  "connections": [
+    { "from": "docks", "to": "market", "type": "road" },
+    { "from": "noble", "to": "market", "type": "road" },
+    { "from": "slums", "to": "market", "type": "alley" },
+    { "from": "eastgate", "to": "market", "type": "road" }
+  ]
+}
